@@ -1,0 +1,349 @@
+{"kind":"deck","id":"neuralretail-ipt","slideCount":12,"slideSize":{"width":1280,"height":720}}
+{"kind":"slide","slide":1,"id":"e3zc3y"}
+{"kind":"slide","slide":2,"id":"cars4x"}
+{"kind":"slide","slide":3,"id":"ko5vsi"}
+{"kind":"slide","slide":4,"id":"azv83i"}
+{"kind":"slide","slide":5,"id":"ptsafu"}
+{"kind":"slide","slide":6,"id":"fyn4ln"}
+{"kind":"slide","slide":7,"id":"vq6573"}
+{"kind":"slide","slide":8,"id":"iytk3o"}
+{"kind":"slide","slide":9,"id":"y6z8ta"}
+{"kind":"slide","slide":10,"id":"hllzc4"}
+{"kind":"slide","slide":11,"id":"mb4127"}
+{"kind":"slide","slide":12,"id":"lrftyw"}
+{"kind":"image","slide":1,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":1,"id":"3","role":"cover contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":1,"id":"4","role":"cover accent rule","shapeType":"rect","bbox":[64,86,7,455]}
+{"kind":"textbox","slide":1,"id":"5","role":"kicker","text":"INTERNSHIP PROJECT PRESENTATION","textPreview":"INTERNSHIP PROJECT PRESENTATION","textChars":31,"textLines":1,"bbox":[86,88,520,26]}
+{"kind":"textbox","slide":1,"id":"6","role":"cover title","text":"NeuralRetail AI Sales Intelligence Platform","textPreview":"NeuralRetail AI Sales Intelligence Platform","textChars":43,"textLines":1,"bbox":[82,130,785,184]}
+{"kind":"textbox","slide":1,"id":"7","role":"cover subtitle","text":"Demand forecasting, customer churn prediction, API serving, dashboarding, and SQLite result storage.","textPreview":"Demand forecasting, customer churn prediction, API serving, dashboarding, and SQLite result storage.","textChars":100,"textLines":1,"bbox":[86,326,610,86]}
+{"kind":"shape","slide":1,"id":"8","role":"cover moment panel","shapeType":"roundRect","bbox":[86,456,390,92]}
+{"kind":"textbox","slide":1,"id":"9","role":"cover moment","text":"Mansi Arun Patil | Final Year B.Tech CSE | Roll No. BT42030","textPreview":"Mansi Arun Patil | Final Year B.Tech CSE | Roll No. BT42030","textChars":59,"textLines":1,"bbox":[112,478,336,40]}
+{"kind":"textbox","slide":1,"id":"10","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":2,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":2,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":2,"id":"4","role":"header","text":"PROJECT NEED","textPreview":"PROJECT NEED","textChars":12,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":2,"id":"5","role":"header","text":"02 / 12","textPreview":"02 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":2,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":2,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":2,"id":"8","role":"title","text":"Why NeuralRetail Was Built","textPreview":"Why NeuralRetail Was Built","textChars":26,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":2,"id":"9","role":"subtitle","text":"Retail teams need a single place to monitor demand trends and identify customers who may leave.","textPreview":"Retail teams need a single place to monitor demand trends and identify customers who may leave.","textChars":95,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":2,"id":"10","role":"card panel: Business Problem","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":2,"id":"11","role":"card accent: Business Problem","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":2,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":2,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":2,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":2,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":2,"id":"16","role":"card label","text":"Business Problem","textPreview":"Business Problem","textChars":16,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"17","role":"card body: Business Problem","text":"Sales and customer data are\nuseful only when converted\ninto timely forecasts, risk\nscores, and clear\ndashboards.","textPreview":"Sales and customer data are | useful only when converted | into timely forecasts, risk | scores, and clear | dashboards.","textChars":112,"textLines":5,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":2,"id":"18","role":"card panel: Project Objective","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":2,"id":"19","role":"card accent: Project Objective","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":2,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":2,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":2,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":2,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":2,"id":"24","role":"card label","text":"Project Objective","textPreview":"Project Objective","textChars":17,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"25","role":"card body: Project Objective","text":"Build a working AI platform\nthat predicts future demand\nand customer churn from\nprepared retail datasets.","textPreview":"Build a working AI platform | that predicts future demand | and customer churn from | prepared retail datasets.","textChars":105,"textLines":4,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":2,"id":"26","role":"card panel: Final Output","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":2,"id":"27","role":"card accent: Final Output","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":2,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":2,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":2,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":2,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":2,"id":"32","role":"card label","text":"Final Output","textPreview":"Final Output","textChars":12,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":2,"id":"33","role":"card body: Final Output","text":"A FastAPI backend, Streamlit\ndashboard, trained model\nartifacts, CSV outputs, and\nSQLite prediction history.","textPreview":"A FastAPI backend, Streamlit | dashboard, trained model | artifacts, CSV outputs, and | SQLite prediction history.","textChars":108,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":2,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":3,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":3,"id":"3","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":3,"id":"4","role":"header","text":"BACKEND INPUTS","textPreview":"BACKEND INPUTS","textChars":14,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":3,"id":"5","role":"header","text":"03 / 12","textPreview":"03 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":3,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":3,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":3,"id":"8","role":"title","text":"Data and Model Assets Used","textPreview":"Data and Model Assets Used","textChars":26,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":3,"id":"9","role":"subtitle","text":"The backend reads cleaned CSV files and trained model artifacts to generate predictions.","textPreview":"The backend reads cleaned CSV files and trained model artifacts to generate predictions.","textChars":88,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":3,"id":"10","role":"metric panel: Main prediction modules: demand forecast and churn prediction","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":3,"id":"11","role":"metric accent: Main prediction modules: demand forecast and churn prediction","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":3,"id":"12","role":"metric value","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":3,"id":"13","role":"metric label","text":"Main prediction modules: demand forecast and churn prediction","textPreview":"Main prediction modules: demand forecast and churn prediction","textChars":61,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":3,"id":"14","role":"metric note","text":"API routes in src/api/main.py","textPreview":"API routes in src/api/main.py","textChars":29,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":3,"id":"15","role":"metric panel: Key CSV sources: raw and processed churn and temperature data","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":3,"id":"16","role":"metric accent: Key CSV sources: raw and processed churn and temperature data","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":3,"id":"17","role":"metric value","text":"4","textPreview":"4","textChars":1,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":3,"id":"18","role":"metric label","text":"Key CSV sources: raw and processed churn and temperature data","textPreview":"Key CSV sources: raw and processed churn and temperature data","textChars":61,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":3,"id":"19","role":"metric note","text":"data/raw and data/processed","textPreview":"data/raw and data/processed","textChars":27,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":3,"id":"20","role":"metric panel: Saved model artifacts: ARIMA and churn classifier","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":3,"id":"21","role":"metric accent: Saved model artifacts: ARIMA and churn classifier","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":3,"id":"22","role":"metric value","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":3,"id":"23","role":"metric label","text":"Saved model artifacts: ARIMA and churn classifier","textPreview":"Saved model artifacts: ARIMA and churn classifier","textChars":49,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":3,"id":"24","role":"metric note","text":"artifacts/models","textPreview":"artifacts/models","textChars":16,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":3,"id":"25","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":4,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":4,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":4,"id":"4","role":"header","text":"ARCHITECTURE","textPreview":"ARCHITECTURE","textChars":12,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":4,"id":"5","role":"header","text":"04 / 12","textPreview":"04 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":4,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":4,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":4,"id":"8","role":"title","text":"End-to-End System Flow","textPreview":"End-to-End System Flow","textChars":22,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":4,"id":"9","role":"subtitle","text":"Data moves from CSV files to ML models, then into API responses, dashboard views, and database records.","textPreview":"Data moves from CSV files to ML models, then into API responses, dashboard views, and database records.","textChars":103,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":4,"id":"10","role":"card panel: Data Layer","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":4,"id":"11","role":"card accent: Data Layer","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":4,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":4,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":4,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":4,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":4,"id":"16","role":"card label","text":"Data Layer","textPreview":"Data Layer","textChars":10,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"17","role":"card body: Data Layer","text":"Raw and processed datasets\nare stored under the data\nfolder for model training\nand dashboard display.","textPreview":"Raw and processed datasets | are stored under the data | folder for model training | and dashboard display.","textChars":101,"textLines":4,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":4,"id":"18","role":"card panel: Model Layer","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":4,"id":"19","role":"card accent: Model Layer","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":4,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":4,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":4,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":4,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":4,"id":"24","role":"card label","text":"Model Layer","textPreview":"Model Layer","textChars":11,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"25","role":"card body: Model Layer","text":"The project loads saved\nARIMA and churn model files\nfrom artifacts/models using\njoblib.","textPreview":"The project loads saved | ARIMA and churn model files | from artifacts/models using | joblib.","textChars":87,"textLines":4,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":4,"id":"26","role":"card panel: Serving Layer","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":4,"id":"27","role":"card accent: Serving Layer","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":4,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":4,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":4,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":4,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":4,"id":"32","role":"card label","text":"Serving Layer","textPreview":"Serving Layer","textChars":13,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":4,"id":"33","role":"card body: Serving Layer","text":"FastAPI serves prediction\nendpoints, while Streamlit\nrenders business-friendly\ncharts and forms.","textPreview":"FastAPI serves prediction | endpoints, while Streamlit | renders business-friendly | charts and forms.","textChars":96,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":4,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":5,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":5,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":5,"id":"4","role":"header","text":"FASTAPI BACKEND","textPreview":"FASTAPI BACKEND","textChars":15,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":5,"id":"5","role":"header","text":"05 / 12","textPreview":"05 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":5,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":5,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":5,"id":"8","role":"title","text":"API Endpoints Demonstrated","textPreview":"API Endpoints Demonstrated","textChars":26,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":5,"id":"9","role":"subtitle","text":"Swagger UI is used to test the backend and prove that the model endpoints are running.","textPreview":"Swagger UI is used to test the backend and prove that the model endpoints are running.","textChars":86,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":5,"id":"10","role":"card panel: /health","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":5,"id":"11","role":"card accent: /health","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":5,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":5,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":5,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":5,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":5,"id":"16","role":"card label","text":"/health","textPreview":"/health","textChars":7,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"17","role":"card body: /health","text":"A simple health route\nreturns status ok and\nconfirms that the API\nservice is alive.","textPreview":"A simple health route | returns status ok and | confirms that the API | service is alive.","textChars":83,"textLines":4,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":5,"id":"18","role":"card panel: /predict/demand","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":5,"id":"19","role":"card accent: /predict/demand","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":5,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":5,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":5,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":5,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":5,"id":"24","role":"card label","text":"/predict/demand","textPreview":"/predict/demand","textChars":15,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"25","role":"card body: /predict/demand","text":"Generates a 30-day forecast\nand stores forecast rows in\nthe demand_forecasts\ndatabase table.","textPreview":"Generates a 30-day forecast | and stores forecast rows in | the demand_forecasts | database table.","textChars":92,"textLines":4,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":5,"id":"26","role":"card panel: /predict/churn","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":5,"id":"27","role":"card accent: /predict/churn","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":5,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":5,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":5,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":5,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":5,"id":"32","role":"card label","text":"/predict/churn","textPreview":"/predict/churn","textChars":14,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":5,"id":"33","role":"card body: /predict/churn","text":"Accepts customer features,\nreturns churn probability\nand prediction, then stores\nthe result.","textPreview":"Accepts customer features, | returns churn probability | and prediction, then stores | the result.","textChars":92,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":5,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":6,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":6,"id":"3","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":6,"id":"4","role":"header","text":"DATABASE","textPreview":"DATABASE","textChars":8,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":6,"id":"5","role":"header","text":"06 / 12","textPreview":"06 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":6,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":6,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":6,"id":"8","role":"title","text":"SQLite Storage and Tables","textPreview":"SQLite Storage and Tables","textChars":25,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":6,"id":"9","role":"subtitle","text":"Prediction outputs are stored in neural_retail.db so the project has a persistent backend record.","textPreview":"Prediction outputs are stored in neural_retail.db so the project has a persistent backend record.","textChars":97,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":6,"id":"10","role":"metric panel: SQLite database file: neural_retail.db in project root","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":6,"id":"11","role":"metric accent: SQLite database file: neural_retail.db in project root","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":6,"id":"12","role":"metric value","text":"1","textPreview":"1","textChars":1,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":6,"id":"13","role":"metric label","text":"SQLite database file: neural_retail.db in project root","textPreview":"SQLite database file: neural_retail.db in project root","textChars":54,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":6,"id":"14","role":"metric note","text":"database_url in settings.py","textPreview":"database_url in settings.py","textChars":27,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":6,"id":"15","role":"metric panel: Tables: demand_forecasts and churn_predictions","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":6,"id":"16","role":"metric accent: Tables: demand_forecasts and churn_predictions","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":6,"id":"17","role":"metric value","text":"2","textPreview":"2","textChars":1,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":6,"id":"18","role":"metric label","text":"Tables: demand_forecasts and churn_predictions","textPreview":"Tables: demand_forecasts and churn_predictions","textChars":46,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":6,"id":"19","role":"metric note","text":"src/db/models.py","textPreview":"src/db/models.py","textChars":16,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":6,"id":"20","role":"metric panel: Demand forecast rows visible after API execution","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":6,"id":"21","role":"metric accent: Demand forecast rows visible after API execution","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":6,"id":"22","role":"metric value","text":"60","textPreview":"60","textChars":2,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":6,"id":"23","role":"metric label","text":"Demand forecast rows visible after API execution","textPreview":"Demand forecast rows visible after API execution","textChars":48,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":6,"id":"24","role":"metric note","text":"SQLite Viewer proof","textPreview":"SQLite Viewer proof","textChars":19,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":6,"id":"25","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":7,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":7,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":7,"id":"4","role":"header","text":"CHURN MODEL","textPreview":"CHURN MODEL","textChars":11,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":7,"id":"5","role":"header","text":"07 / 12","textPreview":"07 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":7,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":7,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":7,"id":"8","role":"title","text":"Prediction 0 vs Prediction 1","textPreview":"Prediction 0 vs Prediction 1","textChars":28,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":7,"id":"9","role":"subtitle","text":"The API converts model probability into a final customer churn decision using a 0.5 threshold.","textPreview":"The API converts model probability into a final customer churn decision using a 0.5 threshold.","textChars":94,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":7,"id":"10","role":"card panel: Prediction 0","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":7,"id":"11","role":"card accent: Prediction 0","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":7,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":7,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":7,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":7,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":7,"id":"16","role":"card label","text":"Prediction 0","textPreview":"Prediction 0","textChars":12,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"17","role":"card body: Prediction 0","text":"Low churn risk. Usually long\ntenure, two-year contract,\nautomatic payment, lower\ncharges, and support\nenabled.","textPreview":"Low churn risk. Usually long | tenure, two-year contract, | automatic payment, lower | charges, and support | enabled.","textChars":110,"textLines":5,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":7,"id":"18","role":"card panel: Prediction 1","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":7,"id":"19","role":"card accent: Prediction 1","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":7,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":7,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":7,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":7,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":7,"id":"24","role":"card label","text":"Prediction 1","textPreview":"Prediction 1","textChars":12,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"25","role":"card body: Prediction 1","text":"High churn risk. Often short\ntenure, month-to-month\ncontract, electronic check,\nhigher charges, and no\nsupport.","textPreview":"High churn risk. Often short | tenure, month-to-month | contract, electronic check, | higher charges, and no | support.","textChars":111,"textLines":5,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":7,"id":"26","role":"card panel: Decision Rule","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":7,"id":"27","role":"card accent: Decision Rule","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":7,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":7,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":7,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":7,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":7,"id":"32","role":"card label","text":"Decision Rule","textPreview":"Decision Rule","textChars":13,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":7,"id":"33","role":"card body: Decision Rule","text":"If churn_probability is\nbelow 0.5, prediction is 0.\nIf it is 0.5 or above,\nprediction is 1.","textPreview":"If churn_probability is | below 0.5, prediction is 0. | If it is 0.5 or above, | prediction is 1.","textChars":91,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":7,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":8,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":8,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":8,"id":"4","role":"header","text":"FORECASTING","textPreview":"FORECASTING","textChars":11,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":8,"id":"5","role":"header","text":"08 / 12","textPreview":"08 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":8,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":8,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":8,"id":"8","role":"title","text":"Demand Forecast Workflow","textPreview":"Demand Forecast Workflow","textChars":24,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":8,"id":"9","role":"subtitle","text":"The demand endpoint creates future predictions and stores each date-value pair in the database.","textPreview":"The demand endpoint creates future predictions and stores each date-value pair in the database.","textChars":95,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":8,"id":"10","role":"card panel: Input","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":8,"id":"11","role":"card accent: Input","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":8,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":8,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":8,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":8,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":8,"id":"16","role":"card label","text":"Input","textPreview":"Input","textChars":5,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"17","role":"card body: Input","text":"Temperature trend data is\nprepared in processed CSV\nfiles and used by the\nforecasting workflow.","textPreview":"Temperature trend data is | prepared in processed CSV | files and used by the | forecasting workflow.","textChars":95,"textLines":4,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":8,"id":"18","role":"card panel: Model","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":8,"id":"19","role":"card accent: Model","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":8,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":8,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":8,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":8,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":8,"id":"24","role":"card label","text":"Model","textPreview":"Model","textChars":5,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"25","role":"card body: Model","text":"The ARIMA model artifact is\nloaded when available;\nfallback forecast values\nsupport API demonstration.","textPreview":"The ARIMA model artifact is | loaded when available; | fallback forecast values | support API demonstration.","textChars":102,"textLines":4,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":8,"id":"26","role":"card panel: Output","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":8,"id":"27","role":"card accent: Output","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":8,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":8,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":8,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":8,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":8,"id":"32","role":"card label","text":"Output","textPreview":"Output","textChars":6,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":8,"id":"33","role":"card body: Output","text":"The API returns a 30-day\nforecast and saves rows with\ndate, predicted_value, and\ncreated_at.","textPreview":"The API returns a 30-day | forecast and saves rows with | date, predicted_value, and | created_at.","textChars":92,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":8,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":9,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":9,"id":"3","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":9,"id":"4","role":"header","text":"DASHBOARD","textPreview":"DASHBOARD","textChars":9,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":9,"id":"5","role":"header","text":"09 / 12","textPreview":"09 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":9,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":9,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":9,"id":"8","role":"title","text":"Streamlit Business Dashboard","textPreview":"Streamlit Business Dashboard","textChars":28,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":9,"id":"9","role":"subtitle","text":"The dashboard makes the project easy to demonstrate without only showing API JSON.","textPreview":"The dashboard makes the project easy to demonstrate without only showing API JSON.","textChars":82,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":9,"id":"10","role":"metric panel: Pages: Trends, Forecast, and Churn","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":9,"id":"11","role":"metric accent: Pages: Trends, Forecast, and Churn","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":9,"id":"12","role":"metric value","text":"3","textPreview":"3","textChars":1,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":9,"id":"13","role":"metric label","text":"Pages: Trends, Forecast, and Churn","textPreview":"Pages: Trends, Forecast, and Churn","textChars":34,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":9,"id":"14","role":"metric note","text":"src/dashboard/app.py","textPreview":"src/dashboard/app.py","textChars":20,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":9,"id":"15","role":"metric panel: Default Streamlit dashboard port","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":9,"id":"16","role":"metric accent: Default Streamlit dashboard port","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":9,"id":"17","role":"metric value","text":"8501","textPreview":"8501","textChars":4,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":9,"id":"18","role":"metric label","text":"Default Streamlit dashboard port","textPreview":"Default Streamlit dashboard port","textChars":32,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":9,"id":"19","role":"metric note","text":"settings.py","textPreview":"settings.py","textChars":11,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":9,"id":"20","role":"metric panel: Default FastAPI backend port","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":9,"id":"21","role":"metric accent: Default FastAPI backend port","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":9,"id":"22","role":"metric value","text":"8000","textPreview":"8000","textChars":4,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":9,"id":"23","role":"metric label","text":"Default FastAPI backend port","textPreview":"Default FastAPI backend port","textChars":28,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":9,"id":"24","role":"metric note","text":"settings.py","textPreview":"settings.py","textChars":11,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":9,"id":"25","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":10,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":10,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":10,"id":"4","role":"header","text":"PROOF SCREENSHOTS","textPreview":"PROOF SCREENSHOTS","textChars":17,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":10,"id":"5","role":"header","text":"10 / 12","textPreview":"10 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":10,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":10,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":10,"id":"8","role":"title","text":"Screenshots To Insert In PPT","textPreview":"Screenshots To Insert In PPT","textChars":28,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":10,"id":"9","role":"subtitle","text":"These are the strongest proof images for the external examiner because they show code, runtime, API, database, and UI.","textPreview":"These are the strongest proof images for the external examiner because they show code, runtime, API, database, and UI.","textChars":118,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":10,"id":"10","role":"card panel: Backend Proof","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":10,"id":"11","role":"card accent: Backend Proof","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":10,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":10,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":10,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":10,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":10,"id":"16","role":"card label","text":"Backend Proof","textPreview":"Backend Proof","textChars":13,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":10,"id":"17","role":"card body: Backend Proof","text":"VS Code project tree,\nuvicorn terminal running,\nSwagger docs page, demand\n200 OK, churn 200 OK\nresponses.","textPreview":"VS Code project tree, | uvicorn terminal running, | Swagger docs page, demand | 200 OK, churn 200 OK | responses.","textChars":105,"textLines":5,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":10,"id":"18","role":"card panel: Database Proof","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":10,"id":"19","role":"card accent: Database Proof","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":10,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":10,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":10,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":10,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":10,"id":"24","role":"card label","text":"Database Proof","textPreview":"Database Proof","textChars":14,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":10,"id":"25","role":"card body: Database Proof","text":"SQLite Viewer showing\nneural_retail.db,\ndemand_forecasts rows, and\nchurn_predictions rows after\nrunning churn API.","textPreview":"SQLite Viewer showing | neural_retail.db, | demand_forecasts rows, and | churn_predictions rows after | running churn API.","textChars":114,"textLines":5,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":10,"id":"26","role":"card panel: Dashboard Proof","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":10,"id":"27","role":"card accent: Dashboard Proof","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":10,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":10,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":10,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":10,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":10,"id":"32","role":"card label","text":"Dashboard Proof","textPreview":"Dashboard Proof","textChars":15,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":10,"id":"33","role":"card body: Dashboard Proof","text":"Streamlit Trends, Forecast,\nand Churn pages, including\nthe churn result card after\nform submission.","textPreview":"Streamlit Trends, Forecast, | and Churn pages, including | the churn result card after | form submission.","textChars":99,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":10,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":11,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":11,"id":"3","role":"content contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":11,"id":"4","role":"header","text":"VIVA PREPARATION","textPreview":"VIVA PREPARATION","textChars":16,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":11,"id":"5","role":"header","text":"11 / 12","textPreview":"11 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":11,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":11,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":11,"id":"8","role":"title","text":"Questions External May Ask","textPreview":"Questions External May Ask","textChars":26,"textLines":1,"bbox":[64,86,760,142]}
+{"kind":"textbox","slide":11,"id":"9","role":"subtitle","text":"Prepare short answers around where data is stored, how predictions work, and how the backend is tested.","textPreview":"Prepare short answers around where data is stored, how predictions work, and how the backend is tested.","textChars":103,"textLines":1,"bbox":[66,234,720,70]}
+{"kind":"shape","slide":11,"id":"10","role":"card panel: Where Is Data Stored?","shapeType":"roundRect","bbox":[84,390,355.3333333333333,224]}
+{"kind":"shape","slide":11,"id":"11","role":"card accent: Where Is Data Stored?","shapeType":"rect","bbox":[84,390,8,224]}
+{"kind":"shape","slide":11,"id":"12","role":"icon badge","shapeType":"ellipse","bbox":[106,414,54,54]}
+{"kind":"shape","slide":11,"id":"13","role":"icon glyph","shapeType":"rect","bbox":[122,443,6,12]}
+{"kind":"shape","slide":11,"id":"14","role":"icon glyph","shapeType":"rect","bbox":[131,435,6,20]}
+{"kind":"shape","slide":11,"id":"15","role":"icon glyph","shapeType":"rect","bbox":[140,428,6,27]}
+{"kind":"textbox","slide":11,"id":"16","role":"card label","text":"Where Is Data Stored?","textPreview":"Where Is Data Stored?","textChars":21,"textLines":1,"bbox":[172,412,247.33333333333331,28]}
+{"kind":"textbox","slide":11,"id":"17","role":"card body: Where Is Data Stored?","text":"CSV input data is in data\nfolder; prediction results\nare stored in\nneural_retail.db SQLite\ntables.","textPreview":"CSV input data is in data | folder; prediction results | are stored in | neural_retail.db SQLite | tables.","textChars":98,"textLines":5,"bbox":[108,476,307.3333333333333,116]}
+{"kind":"shape","slide":11,"id":"18","role":"card panel: Why Prediction 0 or 1?","shapeType":"roundRect","bbox":[463.3333333333333,390,355.3333333333333,224]}
+{"kind":"shape","slide":11,"id":"19","role":"card accent: Why Prediction 0 or 1?","shapeType":"rect","bbox":[463.3333333333333,390,8,224]}
+{"kind":"shape","slide":11,"id":"20","role":"icon badge","shapeType":"ellipse","bbox":[485.3333333333333,414,54,54]}
+{"kind":"shape","slide":11,"id":"21","role":"icon glyph","shapeType":"ellipse","bbox":[498.3333333333333,432,10,10]}
+{"kind":"shape","slide":11,"id":"22","role":"icon glyph","shapeType":"ellipse","bbox":[516.3333333333333,441,10,10]}
+{"kind":"shape","slide":11,"id":"23","role":"icon glyph","shapeType":"rect","bbox":[507.3333333333333,439,19,3]}
+{"kind":"textbox","slide":11,"id":"24","role":"card label","text":"Why Prediction 0 or 1?","textPreview":"Why Prediction 0 or 1?","textChars":22,"textLines":1,"bbox":[551.3333333333333,412,247.33333333333331,28]}
+{"kind":"textbox","slide":11,"id":"25","role":"card body: Why Prediction 0 or 1?","text":"The model returns churn\nprobability; the API\nconverts it into 0 or 1\nusing a 0.5 threshold.","textPreview":"The model returns churn | probability; the API | converts it into 0 or 1 | using a 0.5 threshold.","textChars":91,"textLines":4,"bbox":[487.3333333333333,476,307.3333333333333,116]}
+{"kind":"shape","slide":11,"id":"26","role":"card panel: How Is It Tested?","shapeType":"roundRect","bbox":[842.6666666666666,390,355.3333333333333,224]}
+{"kind":"shape","slide":11,"id":"27","role":"card accent: How Is It Tested?","shapeType":"rect","bbox":[842.6666666666666,390,8,224]}
+{"kind":"shape","slide":11,"id":"28","role":"icon badge","shapeType":"ellipse","bbox":[864.6666666666666,414,54,54]}
+{"kind":"shape","slide":11,"id":"29","role":"icon glyph","shapeType":"roundRect","bbox":[877.6666666666666,429,26,13]}
+{"kind":"shape","slide":11,"id":"30","role":"icon glyph","shapeType":"roundRect","bbox":[882.6666666666666,438,26,13]}
+{"kind":"shape","slide":11,"id":"31","role":"icon glyph","shapeType":"roundRect","bbox":[887.6666666666666,447,20,10]}
+{"kind":"textbox","slide":11,"id":"32","role":"card label","text":"How Is It Tested?","textPreview":"How Is It Tested?","textChars":17,"textLines":1,"bbox":[930.6666666666666,412,247.33333333333331,28]}
+{"kind":"textbox","slide":11,"id":"33","role":"card body: How Is It Tested?","text":"Run FastAPI, open Swagger,\nexecute endpoints, then\nconfirm database rows and\ndashboard pages.","textPreview":"Run FastAPI, open Swagger, | execute endpoints, then | confirm database rows and | dashboard pages.","textChars":93,"textLines":4,"bbox":[866.6666666666666,476,307.3333333333333,116]}
+{"kind":"textbox","slide":11,"id":"34","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}
+{"kind":"image","slide":12,"id":"2","role":"fallback art plate","path":"fallback-data-url","bbox":[0,0,1280,720]}
+{"kind":"shape","slide":12,"id":"3","role":"metrics contrast overlay","shapeType":"rect","bbox":[0,0,1280,720]}
+{"kind":"textbox","slide":12,"id":"4","role":"header","text":"FINAL OUTCOME","textPreview":"FINAL OUTCOME","textChars":13,"textLines":1,"bbox":[64,34,430,24]}
+{"kind":"textbox","slide":12,"id":"5","role":"header","text":"12 / 12","textPreview":"12 / 12","textChars":7,"textLines":1,"bbox":[1114,34,104,24]}
+{"kind":"shape","slide":12,"id":"6","role":"header rule","shapeType":"rect","bbox":[64,64,1152,2]}
+{"kind":"shape","slide":12,"id":"7","role":"header marker","shapeType":"ellipse","bbox":[57,57,16,16]}
+{"kind":"textbox","slide":12,"id":"8","role":"title","text":"Completed Work and Future Scope","textPreview":"Completed Work and Future Scope","textChars":31,"textLines":1,"bbox":[64,86,700,142]}
+{"kind":"textbox","slide":12,"id":"9","role":"subtitle","text":"NeuralRetail demonstrates an end-to-end ML application with deployment-ready project structure.","textPreview":"NeuralRetail demonstrates an end-to-end ML application with deployment-ready project structure.","textChars":95,"textLines":1,"bbox":[66,234,700,70]}
+{"kind":"shape","slide":12,"id":"10","role":"metric panel: FastAPI endpoints for health, demand forecast, and churn prediction","shapeType":"roundRect","bbox":[92,404,330,174]}
+{"kind":"shape","slide":12,"id":"11","role":"metric accent: FastAPI endpoints for health, demand forecast, and churn prediction","shapeType":"rect","bbox":[92,404,330,7]}
+{"kind":"textbox","slide":12,"id":"12","role":"metric value","text":"API","textPreview":"API","textChars":3,"textLines":1,"bbox":[114,428,286,54]}
+{"kind":"textbox","slide":12,"id":"13","role":"metric label","text":"FastAPI endpoints for health, demand forecast, and churn prediction","textPreview":"FastAPI endpoints for health, demand forecast, and churn prediction","textChars":67,"textLines":1,"bbox":[116,486,282,38]}
+{"kind":"textbox","slide":12,"id":"14","role":"metric note","text":"Backend layer","textPreview":"Backend layer","textChars":13,"textLines":1,"bbox":[116,536,282,22]}
+{"kind":"shape","slide":12,"id":"15","role":"metric panel: SQLite prediction history for examiner proof and result tracking","shapeType":"roundRect","bbox":[462,404,330,174]}
+{"kind":"shape","slide":12,"id":"16","role":"metric accent: SQLite prediction history for examiner proof and result tracking","shapeType":"rect","bbox":[462,404,330,7]}
+{"kind":"textbox","slide":12,"id":"17","role":"metric value","text":"DB","textPreview":"DB","textChars":2,"textLines":1,"bbox":[484,428,286,54]}
+{"kind":"textbox","slide":12,"id":"18","role":"metric label","text":"SQLite prediction history for examiner proof and result tracking","textPreview":"SQLite prediction history for examiner proof and result tracking","textChars":64,"textLines":1,"bbox":[486,486,282,38]}
+{"kind":"textbox","slide":12,"id":"19","role":"metric note","text":"Storage layer","textPreview":"Storage layer","textChars":13,"textLines":1,"bbox":[486,536,282,22]}
+{"kind":"shape","slide":12,"id":"20","role":"metric panel: Streamlit dashboard for business presentation and model interaction","shapeType":"roundRect","bbox":[832,404,330,174]}
+{"kind":"shape","slide":12,"id":"21","role":"metric accent: Streamlit dashboard for business presentation and model interaction","shapeType":"rect","bbox":[832,404,330,7]}
+{"kind":"textbox","slide":12,"id":"22","role":"metric value","text":"UI","textPreview":"UI","textChars":2,"textLines":1,"bbox":[854,428,286,54]}
+{"kind":"textbox","slide":12,"id":"23","role":"metric label","text":"Streamlit dashboard for business presentation and model interaction","textPreview":"Streamlit dashboard for business presentation and model interaction","textChars":67,"textLines":1,"bbox":[856,486,282,38]}
+{"kind":"textbox","slide":12,"id":"24","role":"metric note","text":"Frontend layer","textPreview":"Frontend layer","textChars":14,"textLines":1,"bbox":[856,536,282,22]}
+{"kind":"textbox","slide":12,"id":"25","role":"caption","text":"NeuralRetail | Internship Project Presentation","textPreview":"NeuralRetail | Internship Project Presentation","textChars":46,"textLines":1,"bbox":[64,674,980,22]}

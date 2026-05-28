@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: neuralretail-dashboard
+  labels:
+    app: neuralretail-dashboard
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: neuralretail-dashboard
+  template:
+    metadata:
+      labels:
+        app: neuralretail-dashboard
+    spec:
+      containers:
+        - name: dashboard
+          image: neuralretail:latest
+          imagePullPolicy: IfNotPresent
+          command: ["streamlit"]
+          args: ["run", "src/dashboard/app.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+          ports:
+            - containerPort: 8501
+          readinessProbe:
+            httpGet:
+              path: /
+              port: 8501
+            initialDelaySeconds: 15
+            periodSeconds: 10

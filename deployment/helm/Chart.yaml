@@ -1,0 +1,6 @@
+apiVersion: v2
+name: neuralretail
+description: Helm chart for the NeuralRetail FastAPI and Streamlit services
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

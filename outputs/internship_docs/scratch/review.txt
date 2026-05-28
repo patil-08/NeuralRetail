@@ -1,0 +1,45 @@
+--- Page 1 ---
+Intern@ The Skybrisk 
+B.TechCSE,
+MaharashtraInstituteofTechnology,Chh. Sambhajinagar
+InternshipReview– III
+DepartmentofComputerScience and Engineering, 
+MaharashtraInstituteofTechnology,Chh. Sambhajinagar (An
+Autonomous Institute)
+Mansi Arun Patil
+
+--- Page 2 ---
+Week1(2March – 7 March )
+• Project setup and dataset understanding
+• Data cleaning using Pandas
+• Basic EDA and visualization
+• Feature engineering (RFM ,date feature)
+
+--- Page 3 ---
+Week2(9March – 14March )
+• Built basic ML models (Logistic Regression, Decision Tree)
+• Learned Prophet for forecasting
+• Studied LSTM (theory)
+• Model evaluation (accuracy, confusion matrix) 
+
+--- Page 4 ---
+Week3(16March – 21March )
+• Learned churn prediction concepts
+• Customer segmentation using K-Means
+• Introduction to SHAP (model explainability)
+• Basics of Streamlit dashboard
+
+--- Page 5 ---
+Week4(23March – 28March )
+• Introduction to FastAPI (API basics)
+• Understood project architecture
+• Basics of Docker and deployment
+• Documentation and report preparation 
+
+--- Page 6 ---
+Thankyou!
+Email:mansipatil71899@gmail.com
+LinkedIn:https://www.linkedin.com/in/mansi-patil-6343992b8
+GitHub:https://github.com/patil-08
+“Lookingforwardto learningand growingtogetherduring
+this internship.”

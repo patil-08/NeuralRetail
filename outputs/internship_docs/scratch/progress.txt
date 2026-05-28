@@ -1,0 +1,61 @@
+--- Page 1 ---
+13
+G. S. Mandal’s
+MAHARASHTRA INSTITUTE OF TECHNOLOGY
+(An Autonomous Institute)
+Accredited with “Grade A” by NAAC
+Approved by All India Council for Technical Education (AICTE), New Delhi Permanently Affiliated to Dr.
+Babasaheb Ambedkar Marathwada University, Aurangabad.
+Training, Placement and Entrepreneurship Cell
+Form No.3 (Internship Progress Report)
+Name of the student: Mansi Arun Patil Roll No. BT42030
+Course: Final Year B.Tech CSE Academic Year: 2025-26
+We
+ek
+No.
+Date Brief Weekly Report about the work done and or
+observations madeFrom To
+1 2 March 7 March
+In this week, I started with project setup and
+understanding the dataset. I cleaned the data and
+handled missing values using Pandas. I also
+performed basic EDA and created some
+visualizations. Feature engineering like RFM and
+date features was introduced.
+2 9 March 14 March
+In this week, I worked on basic machine learning
+models like Logistic Regression and Decision
+Tree. I also learned basic time-series forecasting
+using Prophet. The concept of LSTM was
+studied, but not fully implemented. Model
+evaluation was done using accuracy and
+confusion matrix.
+
+
+--- Page 2 ---
+13
+3 16 March 21 March
+In this week, I learned about churn prediction and
+customer segmentation. I studied K-Means
+clustering and basic SHAP concepts for model
+explanation. I also got an introduction to
+Streamlit for building dashboards.
+4 23 March 28 March
+In this week, I learned basic FastAPI for creating
+APIs. I understood the overall project structure
+including model, API, and dashboard. I also got
+basic knowledge of Docker and deployment
+concepts. The work ended with documentation,
+but full project implementation was not
+completed.
+N.B.: Additional information, if any, may please be written on separate sheet.
+ASSESSMENT/REMARK OF THE TRAINING OFFICER ON THE BASIS OF WORK
+PERFORMED BY THE INTERN
+CRITERIA ATTENDANCE CONDUCT/
+DISIPLINE
+PROGRESS MOTIVATION CO-
+OPERATION
+*GRADES
+*GRADE ASSIGNED: A=EXCELLENT,B=GOOD,C=FAIR,D=AVERAGE,E=POOR
+Signature of the student Signature of the concerned officer with the seal of
+the organization
