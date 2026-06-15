@@ -1,6 +1,6 @@
 {
   "model": "ARIMA demand forecast",
-  "evaluated_at": "2026-05-28T17:06:56.496359",
+  "evaluated_at": "2026-06-03T12:38:13.805994",
   "test_rows": 30,
   "horizon_days": 30,
   "mape_percent": 12.2912,
