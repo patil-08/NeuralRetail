@@ -41,3 +41,4 @@ neural_retail.db
 venv/
 mlruns/
 *.log
+outputs/metrics/
